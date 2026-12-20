@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">周师课表</string>
+    <string name="school_name">周口师范学院</string>
+    <string name="school_home">https://jwgl.zknu.edu.cn/</string>
+</resources>

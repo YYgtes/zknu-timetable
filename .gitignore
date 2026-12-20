@@ -1,0 +1,16 @@
+# 构建产物
+build/
+.gradle/
+local.properties
+*.apk
+*.idsig
+*.ap_
+*.dex
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# 签名（如需公开仓库请自行保管）
+ks.jks
